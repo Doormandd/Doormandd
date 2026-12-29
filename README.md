@@ -13,4 +13,4 @@ M.Eng. candidate in **Geological Engineering** at Chengdu University of Technolo
 - 🌐 Homepage: [doormandd.github.io](https://doormandd.github.io/)
 - 📄 CV: [Rui_Ding_CV.pdf](https://doormandd.github.io/files/Rui_Ding_CV.pdf)
 - 🔬 ORCID: [0009-0007-4957-8574](https://orcid.org/0009-0007-4957-8574)
-- 📧 Email: dr1012324010@gmail.com
+- 📧 Email: dr028118@outlook.com
